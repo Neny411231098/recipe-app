@@ -51,7 +51,7 @@ const DetailRecipe = () => {
             <View style={styles.statCard}>
               <Ionicons name="people" size={20} color={COLOR.Active} />
               <Text style={styles.statValue}>{recipe?.servings}</Text>
-              <Text style={styles.statLabel}> servings (Minutes)</Text>
+              <Text style={styles.statLabel}> servings</Text>
             </View>
           </View>
           <View style={styles.statsContainer}>
